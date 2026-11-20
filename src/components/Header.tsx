@@ -12,6 +12,7 @@ const LINKS = [
   { href: "/planos", label: "Planos" },
   { href: BLOG_URL, label: "Blog", external: true },
   { href: "/contato", label: "Contato" },
+  { href: "/suporte-remoto", label: "Suporte remoto" },
 ];
 
 export default function Header() {

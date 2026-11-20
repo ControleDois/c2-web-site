@@ -32,6 +32,7 @@ export default function Footer() {
           <ul className="mt-4 flex flex-col gap-2.5 text-[14px] text-ink-soft">
             <li><a href={SIGNUP_URL} className="hover:text-brand-700">Testar {TRIAL_DAYS} dias grátis</a></li>
             <li><a href={APP_URL} className="hover:text-brand-700">Entrar no sistema</a></li>
+            <li><Link href="/suporte-remoto" className="hover:text-brand-700">Suporte remoto</Link></li>
             {CONTACT_EMAIL && (
               <li><a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-brand-700">{CONTACT_EMAIL}</a></li>
             )}

@@ -20,6 +20,12 @@ export function contactHref(message?: string) {
 
 export const WHATSAPP_ENABLED = Boolean(whatsapp);
 
+// Suporte remoto (C2 Remote Helper): instaladores publicados na release c2-nightly do GitHub,
+// com nome fixo — o link não muda a cada versão.
+const REMOTE_HELPER_RELEASE = "https://github.com/ControleDois/c2-remote-helper/releases/download/c2-nightly";
+export const REMOTE_HELPER_DOWNLOAD_URL = `${REMOTE_HELPER_RELEASE}/c2-remote-helper-x86_64.exe`;
+export const REMOTE_HELPER_ARM_DOWNLOAD_URL = `${REMOTE_HELPER_RELEASE}/c2-remote-helper-aarch64.exe`;
+
 // Teste grátis: o botão leva direto à criação de conta no sistema.
 export const TRIAL_DAYS = 7;
 export const SIGNUP_URL = `${APP_URL}/?cadastro=1`;
