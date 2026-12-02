@@ -25,6 +25,7 @@ export const WHATSAPP_ENABLED = Boolean(whatsapp);
 const REMOTE_HELPER_RELEASE = "https://github.com/ControleDois/c2-remote-helper/releases/download/c2-nightly";
 export const REMOTE_HELPER_DOWNLOAD_URL = `${REMOTE_HELPER_RELEASE}/c2-remote-helper-x86_64.exe`;
 export const REMOTE_HELPER_ARM_DOWNLOAD_URL = `${REMOTE_HELPER_RELEASE}/c2-remote-helper-aarch64.exe`;
+export const REMOTE_HELPER_ANDROID_DOWNLOAD_URL = `${REMOTE_HELPER_RELEASE}/c2-remote-helper.apk`;
 
 // Teste grátis: o botão leva direto à criação de conta no sistema.
 export const TRIAL_DAYS = 7;
